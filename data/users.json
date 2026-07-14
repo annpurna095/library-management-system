@@ -1,0 +1,62 @@
+{
+
+    "users": [
+		  {
+		    "id": 1,
+		    "name": "Aman",
+		    "surname": "Verma",
+		    "email": "aman.verma@example.com",
+		    "issuedbook": 101,
+		    "issueddate": "2026-06-01",
+		    "returndate": "2026-06-15",
+		    "subscriptiontype": "annual",
+		    "subscriptiondate": "2022-03-15"
+		  },
+		  {
+		    "id": 2,
+		    "name": "Priya",
+		    "surname": "Singh",
+		    "email": "priya.singh@example.com",
+		    "issuedbook": null,
+		    "issueddate": null,
+		    "returndate": null,
+		    "subscriptiontype": "monthly",
+		    "subscriptiondate": "2023-07-02"
+		  },
+		  {
+		    "id": 3,
+		    "name": "Rahul",
+		    "surname": "Kumar",
+		    "email": "rahul.kumar@example.com",
+		    "issuedbook": 305,
+		    "issueddate": "2026-05-20",
+		    "returndate": "2026-06-05",
+		    "subscriptiontype": "annual",
+		    "subscriptiondate": "2021-11-20"
+		  },
+		  {
+		    "id": 4,
+		    "name": "Library",
+		    "surname": "Admin",
+		    "email": "admin@library.local",
+		    "issuedbook": null,
+		    "issueddate": null,
+		    "returndate": null,
+		    "subscriptiontype": "lifetime",
+		    "subscriptiondate": "2020-01-01"
+		  },
+		  {
+		    "id": 5,
+		    "name": "Sara",
+		    "surname": "Ali",
+		    "email": "sara.ali@example.com",
+		    "issuedbook": 101,
+		    "issueddate": "2026-07-01",
+		    "returndate": "2026-07-15",
+		    "subscriptiontype": "annual",
+		    "subscriptiondate": "2024-05-10"
+		  }
+		]
+}
+
+
