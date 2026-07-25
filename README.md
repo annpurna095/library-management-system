@@ -49,4 +49,18 @@ GET: Get all issued with their fine amount
 npm init
 npm i express
 npm i nodemon --save-dev
+npm run dev -> to start the appl
+
+npm i/npm install -> to restore node_modules and package-lock.json 
+
+npm i mongoose
+npm install mongodb
+npm i dotenv
 npm run dev
+
+## MVC Architecture
+    >> M: Model (Structure of our MongoDB)
+    >> V: View (Frontend)
+    >> C: Controllers (Brain/Logic of a route)
+
+## DTO (Data Transfer Object)
