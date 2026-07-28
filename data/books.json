@@ -1,0 +1,47 @@
+{
+    "books":[
+        {
+		"id": 1,
+		"name": "Introduction to Node.js",
+		"author": "M. Sharma",
+		"genre": "Programming",
+		"price": 499.0,
+		"publisher": "TechPress"
+	},
+	{
+		"id": 2,
+		"name": "Express in Action",
+		"author": "S. Patel",
+		"genre": "Web Development",
+		"price": 599.0,
+		"publisher": "WebWorks"
+	},
+	{
+		"id": 3,
+		"name": "Data Structures with JavaScript",
+		"author": "R. Nair",
+		"genre": "Computer Science",
+		"price": 749.5,
+		"publisher": "AlgoBooks"
+	},
+	{
+		"id": 4,
+		"name": "Modern Web Architectures",
+		"author": "L. Gupta",
+		"genre": "Software Engineering",
+		"price": 899.0,
+		"publisher": "Architect Media"
+	},
+	{
+		"id": 5,
+		"name": "Design Patterns in JavaScript",
+		"author": "K. Rao",
+		"genre": "Programming",
+		"price": 549.0,
+		"publisher": "PatternHouse"
+	}
+    ]
+
+}
+
+
